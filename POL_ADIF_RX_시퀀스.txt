@@ -1,0 +1,8 @@
+RX 시퀀스
+
+1. I2C_INT 핀은 초기 high로 유지된다
+2. 프로그램의 시작과 동시에 I2C_INT 핀으로 low 10ms 펄스를 생성해서 전송한다
+3. 해당 power point(C:\00_Claude\02_POL_Emulator\02_KEN_POL\Dell ADIF_Gen1\Dell_ADIF_Gen1_LCD_Spec_4x3_KEN_ENG.pptx)는
+TX기준 spec.이며 이를  RX 기준으로 구현해야 한다 (TX에서 read mode10, mode7, mode8, mode9)를 차례대로 읽을때
+   스펙에 맞게 (데이터를 TX에 전송해야한다) 
+4. mode7, mode8, mode9의 값을 변경가능하게 S/W로 구현한다 
